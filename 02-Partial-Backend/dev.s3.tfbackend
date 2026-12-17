@@ -1,0 +1,3 @@
+bucket = "terraform-state-bucket-17"
+key    = "01-backends/state.tfstate"
+region = "ap-southeast-1"
