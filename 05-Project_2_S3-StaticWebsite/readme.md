@@ -1,3 +1,5 @@
+ Resources that are used in this project.
+==========================================
 aws_s3_bucket
 random_id
 aws_s3_bucket_public_access_block

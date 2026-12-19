@@ -13,6 +13,8 @@
 [DONE] Destroy everything
 
 
+ Resources that are used in this project.
+==========================================
 aws_instance.web
 aws_internet_gateway.my-igw
 aws_route_table.pub-rt
